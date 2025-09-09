@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Page</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+    <div class="signup-container">
+        <h2>Sign Up</h2>
+        <form id="signupForm" action="/signup" method="post">
+            <input type="text" name="fullname" placeholder="Full Name" required><br>
+            <input type="email" name="email" placeholder="Email Address" required><br>
+            <input type="password" name="password" placeholder="Create Password" required><br>
+            <input type="password" name="password2" placeholder="Verify Password" required><br>
+            <input type="submit" value="Sign Up">
+        </form>
+    </div>
+
+    <div class="logo">
+        <img src="logo.png" alt="Your Logo" width="300px" height="300px">
+    </div>
+
+    <script>
+        // Handle form submission
+        document.getElementById('signupForm').addEventListener('submit', function (e) {
+            e.preventDefault(); // Prevent default form submission
+
+            // Optionally, here you could add AJAX code to submit the form data
+            // For now, we simulate successful signup and navigate to home page
+
+            // Simulate delay, then redirect
+            setTimeout(function () {
+                window.location.href = "index.html"; // Redirect to home page
+            }, 500); // small delay to mimic signup process
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <h2>Login</h2>
+        <form id="loginForm" action="/login" method="post">
+            <input type="email" name="email" placeholder="Email" required><br>
+            <input type="password" name="password" placeholder="Password" required><br>
+            <input type="submit" value="Login">
+        </form>
+    </div>
+
+    <div class="logo">
+        <img src="logo.png" alt="Your Logo" width="300px" height="300px">
+    </div>
+
+    <script>
+        // Handle form submission
+        document.getElementById('loginForm').addEventListener('submit', function (e) {
+            e.preventDefault(); // Prevent default form submission
+
+            // You could place AJAX login logic here if needed
+            // For now, we simulate successful login and redirect to home page
+
+            setTimeout(function () {
+                window.location.href = "index.html"; // Redirect to home page
+            }, 500); // small delay to mimic login process
+        });
+    </script>
+</body>
+
+</html>
